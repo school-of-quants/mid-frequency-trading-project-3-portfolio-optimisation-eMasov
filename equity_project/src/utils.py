@@ -21,6 +21,10 @@ def load_config(config_path: str) -> Dict:
 
 
 def save_dict(dict_, path):
+<<<<<<< HEAD
+=======
+    """Сохраняет словарь в json файл"""
+>>>>>>> experimental
     with open(
         path,
         "w",

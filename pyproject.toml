@@ -2,7 +2,11 @@
 name = "equity_project"
 version = "0.1.0"
 description = "Project 3 example"
+<<<<<<< HEAD
 authors = ["Евсин Игорь Русланович <igor.evsin@squants.education>"]
+=======
+authors = ["Масов Егор Александрович <egor.masov@yandex.ru>"]
+>>>>>>> experimental
 readme = "README.md"
 
 [tool.poetry.dependencies]

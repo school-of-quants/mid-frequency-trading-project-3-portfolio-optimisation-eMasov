@@ -4,4 +4,29 @@ backtest_start_date: "2022-01-01"
 backtest_end_date: "2025-12-31"
 
 init_cash: 20000000
+<<<<<<< HEAD
 fees: 0.001
+=======
+fees: 0.001
+
+# ------------------
+# я пробовал разные наборы гиперпараметров, решил, что удобнее будет писать сюда
+
+
+# берем топ-15 компаний, каждую с весом не большое 0.20, кжадые 7 дней ребалансируем портфель
+# кажется, неделя оптимальна, чтобы и не тартить слишком много денег на комиссии, и иметь адаптивность стратегии
+top_n: 15
+max_weight: 0.20
+rebalance_freq: 7
+max_turnover: 0.3
+regime_ma_window: 200
+regime_hysteresis: 0.02
+regime_bear_equity: 0.3
+target_vol: 0.15
+forward_period: 21
+top_quantile: 0.2
+retrain_months: 6
+min_train_years: 2
+sector_max_weight: 0.25
+sector_min_stocks: 1
+>>>>>>> experimental
